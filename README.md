@@ -1,7 +1,7 @@
 # PDF Meld — 100% Free, Unlimited & Local AI PDF Toolkit (23 Languages)
 
 **Official Website:** https://pdfmeld.online  
-**Verified Listing:** https://saashub.com
+**Verified Listing:** https://saashub.com/pdfmeld-alternatives
 
 PDF Meld is a browser-based, privacy-first AI PDF toolkit that processes files locally on your device with zero server uploads, zero file limits, and no registration required.
 
