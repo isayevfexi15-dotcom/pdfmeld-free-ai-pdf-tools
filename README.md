@@ -4,6 +4,8 @@
 **Verified Listing:** https://saashub.com/pdfmeld-alternatives
 
 **GitLab Mirror:** https://gitlab.com/pdfmeld-group/pdfmeld-free-ai-pdf-tools
+**Bitbucket Mirror:** [https://bitbucket.org/pdfmeld-online/pdfmeld-free-ai-pdf-tools
+
  
 PDF Meld is a browser-based, privacy-first AI PDF toolkit that processes files locally on your device with zero server uploads, zero file limits, and no registration required.
 
